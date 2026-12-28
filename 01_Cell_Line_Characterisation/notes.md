@@ -1,50 +1,90 @@
-#  EXERCISE : 1 - A549 cell-line characterization
 
-##  OBJECTIVE:
-         To investigate the origin, biological characteristics and genetic mutations of the A549 cancer cell line.
-         
-##  DATABASE USED:
-         Cellosaurus
-|PARAMETERS|Finding|
+# Exercise 1: A549 Cell Line Characterisation
+
+## Objective
+
+To investigate the origin, biological characteristics and genetic mutations of the A549 cancer cell line.
+
+## Database Used
+
+Cellosaurus
+
+## Cell Line Characteristics
+
+| Parameter | Finding |
 |---|---|
-|cell line name| A549|
-|Accession number|CVCL_0023|
-|Species|_Homo sapiens_|
-|Disease|Lung adenocarcinoma|
-|Category| Cancer cell line
-|Tissue origin|insitu Lung|
-|Donor age|58 y|
-|Donor Sex|Male|
+| Cell line name | A549 |
+| Accession number | CVCL_0023 |
+| Species | *Homo sapiens* |
+| Disease | Lung adenocarcinoma |
+| Category | Cancer cell line |
+| Tissue origin | Lung (in situ) |
+| Donor age | 58 years |
+| Donor sex | Male |
 
-##    GENETIC MUTATIONS:
-|---|---|
-|Gene 1|KRAS|STK11(serine/threonine kinase 11)|TP53|
-|HGNC|6407|11389|11998|
-|variation|Simple|Simple|None|
-|Protein change|p.Gly12ser|p.Gln37.ter|None reported|
-|zygosity|Homozygous| Homozygous|Homozygous|                                       
-|Mutation|Missense( change in nucleotide alters the codon , replacing an amino acid with another)|Nonsense(Change in nucleotide alters the codon, replacing amino acid with stop signal)|None reported|
+## Genetic Mutations
 
+| Parameter | KRAS | STK11 | TP53 |
+|---|---|---|---|
+| HGNC ID | 6407 | 11389 | 11998 |
+| Protein change | p.Gly12Ser | p.Gln37Ter | None reported |
+| Zygosity | Homozygous | Homozygous | Not established |
+| Mutation type | Missense | Nonsense | None reported |
 
-## ROLE  OF KRAS :
-KRAS gene is involved in cell growth and proliferation. Mutation at amino acid position 12 where the serine (hydroxymethyl side chain) replacing glycine(hydrogen side chain)  results in 
-     dirstrupts normal cellular signalling and promote uncontrolled proliferation.
-## ROLE OF STK11:
-STK 11 involves in cell growth, metabolism and energy balance. The Q37 nonsense mutation results in changes in amino acid position 37 where it replaces glutamine with Termination signal.This produces non functional, turnicated proteins.
-## ROLE OF TP53:
-TP53 is a Tumor Suppressor gene encodes of p53 protein. It is called guardian of genome which prevents damaged DNA from dividing.
+### Mutation Types
 
-### BIOLOGICAL INTERPRETATION :
-KRAS and STK11 mutations may disrupt cell growth, proliferation, metabolism and energy balance. A549 illustrates genetic heterogeneity, as cancer can develop without a TP53 mutation.
+- **Missense mutation:** A nucleotide substitution that changes a codon, resulting in the replacement of one amino acid with another.
+- **Nonsense mutation:** A nucleotide substitution that changes an amino acid codon into a premature stop codon.
+- **Homozygous mutation:** The same genetic variant is present in both alleles in a diploid context.
 
-### LIMITATIONS
+## Role of KRAS
 
-A549 cannot fully represent human lung tumours. Further experimental evidence is required to confirm the functional effects of these mutations.
+KRAS encodes a small GTPase involved in cellular signalling, cell growth and proliferation.
 
-### REFERENCE
+The G12S mutation replaces glycine, which has a hydrogen side chain, with serine, which has a hydroxymethyl side chain, at amino acid position 12.
+
+This mutation can disrupt normal cellular signalling and promote uncontrolled cell proliferation.
+
+## Role of STK11
+
+STK11 (serine/threonine kinase 11) is a tumour suppressor gene involved in regulating cell growth, metabolism and energy balance.
+
+The Q37* nonsense mutation introduces a premature stop codon at amino acid position 37, potentially resulting in a truncated protein or loss of functional protein.
+
+## Role of TP53
+
+TP53 is a tumour suppressor gene that encodes the p53 protein.
+
+Known as the guardian of the genome, p53 regulates DNA damage responses, cell cycle arrest, apoptosis and cellular senescence.
+
+No TP53 mutation was reported in the examined Cellosaurus entry. However, this does not establish normal TP53 function.
+
+## Combined Biological Interpretation
+
+KRAS and STK11 mutations may contribute to abnormal cell growth, proliferation, metabolism and energy balance in A549 cells.
+
+These findings highlight the importance of investigating multiple genetic alterations when studying cancer cell lines.
+
+## Limitations
+
+- A549 cannot fully represent the genetic heterogeneity of human lung tumours.
+- Database annotations depend on available published evidence.
+- The absence of a reported mutation does not confirm the absence of genetic alterations.
+- Further experimental evidence is required to establish the functional effects of these mutations.
+
+## Learning Outcomes
+
+- Retrieval of cell line information using Cellosaurus.
+- Identification and interpretation of genetic mutations.
+- Understanding missense and nonsense mutations.
+- Understanding oncogenes and tumour suppressor genes.
+- Biological interpretation of cancer-associated genetic alterations.
+- Scientific documentation using Markdown and GitHub.
+
+## Reference
 
 Cellosaurus — A549 (CVCL_0023)
+
 https://www.cellosaurus.org/CVCL_0023
 
-Accessed: 24 December 2026
-     
+Accessed: 24 December 2026.
